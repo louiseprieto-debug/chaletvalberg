@@ -82,7 +82,6 @@ NAV = [
     ("grp-chalet", None, T("The Chalet", "Le Chalet"), [
         ("chalet", "chalet.html", T("Chalet", "Chalet")),
         ("studio", "studio.html", T("Studio", "Studio")),
-        ("rooms", "rooms.html", T("Rooms", "Chambres")),
     ]),
     ("rates", "rates.html", T("Rates", "Tarifs"), None),
     ("availability", "availability.html", T("Availability", "Disponibilités"), None),
@@ -322,9 +321,8 @@ home_body = '''
           "56 pistes et 90 km de ski l'hiver. Randonnée, vélo, kayak, golf et luge d'été quand la neige fond."),
     el=T("Explore", "Découvrir"), eh=T("Everything you need to plan your stay", "Tout pour préparer votre séjour"),
     cards="".join([
-        card("chalet.html", "chalet_winter", T("The Chalet", "Le Chalet"), T("Timber-framed, up to 11 guests, balconies facing the slopes.", "Chalet à pans de bois, jusqu'à 11 personnes, balcons face aux pistes."), False),
-        card("studio.html", "studio", T("The Studio", "Le Studio"), T("Interlinked with the Chalet, with its own kitchen. Up to 4 guests.", "Relié au Chalet, avec sa propre cuisine. Jusqu'à 4 personnes."), False),
-        card("rooms.html", "caprice", T("Rooms", "Chambres"), T("Three bedrooms, each different, with views from the balconies.", "Trois chambres, chacune différente, avec vue depuis les balcons."), False),
+        card("chalet.html", "chalet_winter", T("The Chalet", "Le Chalet"), T("Timber-framed, up to 11 guests, three bedrooms and balconies facing the slopes.", "Chalet à pans de bois, jusqu'à 11 personnes, trois chambres et balcons face aux pistes."), True),
+        card("studio.html", "studio", T("The Studio", "Le Studio"), T("Interlinked with the Chalet, with its own kitchen. Up to 4 guests.", "Relié au Chalet, avec sa propre cuisine. Jusqu'à 4 personnes."), True),
         card("valberg.html", "slopes", T("Valberg", "Valberg"), T("56 pistes in winter, hiking, golf and water sports in summer.", "56 pistes l'hiver, randonnée, golf et sports d'eau l'été."), True),
         card("getting-there.html", "village", T("Getting there", "Accès"), T("Address, parking and how to reach the chalet.", "Adresse, parking et accès au chalet."), True),
     ]),
@@ -363,7 +361,7 @@ chalet_body = pagehead(
       <h2>%s</h2>
       <p>%s</p>
       <p>%s</p>
-      <div class="cta-row" style="margin-top:28px"><a class="btn btn-line" href="rooms.html">%s</a><a class="btn btn-line" href="studio.html">%s</a></div>
+      <div class="cta-row" style="margin-top:28px"><a class="btn btn-line" href="#bedrooms">%s</a><a class="btn btn-line" href="studio.html">%s</a></div>
     </div>
     %s
   </div>
@@ -383,7 +381,20 @@ chalet_body = pagehead(
   </div>
 </section>
 
-<section>
+<section id="bedrooms">
+  <div class="wrap">
+    <div class="head">
+      <p class="label">%s</p>
+      <h2>%s</h2>
+      <p>%s</p>
+    </div>
+%s
+%s
+%s
+  </div>
+</section>
+
+<section id="living" class="band">
   <div class="wrap">
     <div class="head">
       <p class="label">%s</p>
@@ -394,7 +405,7 @@ chalet_body = pagehead(
   </div>
 </section>
 
-<section class="band">
+<section id="facilities">
   <div class="wrap">
     <div class="head">
       <p class="label">%s</p>
@@ -412,6 +423,21 @@ chalet_body = pagehead(
 </section>
 ''' % (
     img("facade"), img("view_south"), img("slopes"),
+    T("Bedrooms", "Chambres"), T("Three bedrooms, each different", "Trois chambres, chacune différente"),
+    T("Every bedroom has fitted wardrobes and views, and extra pop-up beds can be added for larger families.",
+      "Chaque chambre a des armoires encastrées et une belle vue, et des lits d'appoint peuvent être ajoutés pour les familles nombreuses."),
+    room("roquefort", T("Chalet", "Chalet"), "Chambre Roquefort",
+         T("Two single beds, with room to add a third pop-up bed. Fitted wardrobes and a private balcony with views of the ski slopes.",
+           "Deux lits simples, avec possibilité d'ajouter un troisième lit d'appoint. Armoires encastrées et balcon privé avec vue sur les pistes."),
+         [T("2 single beds", "2 lits simples"), T("+1 pop-up bed", "+1 lit d'appoint"), T("Private balcony", "Balcon privé")]),
+    room("brie", T("Chalet", "Chalet"), "Chambre Brie",
+         T("Bunk beds plus one single bed, with room for two pop-up beds. Fitted wardrobes and access to a balcony with fabulous views. A good room for children's sleepovers.",
+           "Lits superposés et un lit simple, avec deux lits d'appoint possibles. Armoires encastrées et accès à un balcon avec vue superbe. Idéale pour les pyjama-parties des enfants."),
+         [T("Bunk beds", "Lits superposés"), T("+1 single", "+1 lit simple"), T("+2 pop-up beds", "+2 lits d'appoint")], flip=True),
+    room("caprice", T("Chalet", "Chalet"), "Chambre Caprice des Dieux",
+         T("One double bed, with room to add a pop-up bed. Fitted wardrobes, a Velux window and access to a balcony with fabulous views.",
+           "Un lit double, avec possibilité d'ajouter un lit d'appoint. Armoires encastrées, fenêtre de toit et accès à un balcon avec vue superbe."),
+         [T("Double bed", "Lit double"), T("+1 pop-up bed", "+1 lit d'appoint"), T("Velux window", "Fenêtre de toit")]),
     T("Living spaces", "Espaces de vie"), T("Kitchen and lounge", "Cuisine et salon"),
     room("kitchen", T("Chalet", "Chalet"), T("Kitchen", "Cuisine"),
          T("Oven and hob with extractor fan, microwave, raclette set, dishwasher, fridge-freezer, toaster and coffee machine.",
@@ -463,43 +489,6 @@ pages["studio.html"] = page_shell(
     "Le Studio à Valberg : studio indépendant, jusqu'à 4 personnes | Le Grand Fromage",
     "Self-catering studio in Valberg for up to 4, with its own kitchen and bathroom. Book it alone or together with the Chalet for up to 15 guests.",
     studio_body)
-
-# ---- ROOMS
-rooms_body = pagehead(
-    T("The Chalet", "Le Chalet"),
-    T("Three bedrooms, each different", "Trois chambres, chacune différente"),
-    T("Every bedroom in the Chalet has fitted wardrobes and views, and extra pop-up beds can be added for larger families.",
-      "Chaque chambre du Chalet a des armoires encastrées et une belle vue, et des lits d'appoint peuvent être ajoutés pour les familles nombreuses.")) + '''
-<section class="first">
-  <div class="wrap">
-%s
-%s
-%s
-    <p class="note">%s <a href="chalet.html" style="color:var(--gold-text)">%s</a> · <a href="studio.html" style="color:var(--gold-text)">%s</a></p>
-  </div>
-</section>
-''' % (
-    room("roquefort", T("Chalet", "Chalet"), "Chambre Roquefort",
-         T("Two single beds, with room to add a third pop-up bed. Fitted wardrobes and a private balcony with views of the ski slopes.",
-           "Deux lits simples, avec possibilité d'ajouter un troisième lit d'appoint. Armoires encastrées et balcon privé avec vue sur les pistes."),
-         [T("2 single beds", "2 lits simples"), T("+1 pop-up bed", "+1 lit d'appoint"), T("Private balcony", "Balcon privé")]),
-    room("brie", T("Chalet", "Chalet"), "Chambre Brie",
-         T("Bunk beds plus one single bed, with room for two pop-up beds. Fitted wardrobes and access to a balcony with fabulous views. A good room for children's sleepovers.",
-           "Lits superposés et un lit simple, avec deux lits d'appoint possibles. Armoires encastrées et accès à un balcon avec vue superbe. Idéale pour les pyjama-parties des enfants."),
-         [T("Bunk beds", "Lits superposés"), T("+1 single", "+1 lit simple"), T("+2 pop-up beds", "+2 lits d'appoint")], flip=True),
-    room("caprice", T("Chalet", "Chalet"), "Chambre Caprice des Dieux",
-         T("One double bed, with room to add a pop-up bed. Fitted wardrobes, a Velux window and access to a balcony with fabulous views.",
-           "Un lit double, avec possibilité d'ajouter un lit d'appoint. Armoires encastrées, fenêtre de toit et accès à un balcon avec vue superbe."),
-         [T("Double bed", "Lit double"), T("+1 pop-up bed", "+1 lit d'appoint"), T("Velux window", "Fenêtre de toit")]),
-    T("More places to sleep:", "Autres couchages :"),
-    T("lounge sofa bed in the Chalet", "canapé-lit du salon au Chalet"),
-    T("the Studio and its bunk-bed alcove", "le Studio et son alcôve avec lits superposés")) + cta()
-pages["rooms.html"] = page_shell(
-    "rooms.html", "rooms",
-    "Bedrooms in the Chalet, Valberg: Roquefort, Brie, Caprice | Le Grand Fromage",
-    "Les chambres du Chalet à Valberg : Roquefort, Brie, Caprice | Le Grand Fromage",
-    "Three bedrooms in a Valberg ski chalet: Roquefort, Brie and Caprice des Dieux. Fitted wardrobes, balcony views and pop-up beds for families.",
-    rooms_body)
 
 # ---- RATES
 rates_body = pagehead(
