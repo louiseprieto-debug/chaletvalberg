@@ -1,7 +1,10 @@
-# Chalet Le Grand Fromage, Valberg
+# Chalet Le Grand Fromage & Studio, Valberg
 
-Bilingual (English/French) one-page website for Chalet Le Grand Fromage and its adjoining Studio, a self-catering holiday rental in Valberg, Alpes-Maritimes, France.
+Bilingual (EN/FR) multi-page website for lgfchalets.co.uk. Plain HTML, CSS and JS: no build step is needed to host it.
 
-- `index.html`: the whole site (HTML, CSS and a little JavaScript in one file).
-- Photos load from the current lgfchalets.co.uk image server. Save copies of them before that hosting ends.
-- Availability calendar: replace `YOUR_CALENDAR_ID` in `index.html` with the Google Calendar ID.
+Pages: Home, The Chalet (Chalet, Studio, Rooms), Rates, Availability, Practical info (Getting there, Valberg, FAQ), Contact.
+
+- Upload the whole folder (index.html, the other pages, `assets/`, `sitemap.xml`, `robots.txt`) to any web host.
+- Photos currently load from the old site's server. Once downloaded they will be bundled in `images/`.
+- Availability calendar: replace `YOUR_CALENDAR_ID` in `availability.html` with the public Google Calendar ID.
+- `_source/build.py` regenerates all pages (`python3 build.py`); edit copy there rather than in each page.

@@ -1,260 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-en="Family Ski Chalet in Valberg, Sleeps 15 | Chalet à louer" data-title-fr="Chalet de famille à Valberg, 15 personnes | Chalet à louer">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Family Ski Chalet in Valberg, Sleeps 15 | Chalet à louer</title>
 <meta name="description" content="Spacious self-catering chalet in Valberg for families and groups of up to 15. Balconies facing the slopes, 400 m to the lift. Chalet à louer à Valberg, Alpes-Maritimes.">
-<meta property="og:title" content="Family ski chalet in Valberg, sleeps 15 | Chalet à louer">
+<link rel="canonical" href="https://www.lgfchalets.co.uk/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Family Ski Chalet in Valberg, Sleeps 15 | Chalet à louer">
 <meta property="og:description" content="Spacious self-catering chalet in Valberg for families and groups of up to 15. Balconies facing the slopes, 400 m to the lift. Chalet à louer à Valberg, Alpes-Maritimes.">
+<meta property="og:url" content="https://www.lgfchalets.co.uk/">
 <meta property="og:image" content="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/Snowy_Chalet2-1920w.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  /* Layout: ResortLux-style hospitality page. Full-bleed scenic hero, then modest framed photos
-     (the source photos are small, so only the large ones run edge to edge). */
-  :root{
-    --bg:#FFFFF0;            /* ivory */
-    --surface:#FFFFFF;
-    --ink:#0F172A;           /* navy */
-    --ink-soft:#4A5268;
-    --gold:#B8860B;
-    --gold-text:#85610A;     /* gold dark enough for small text on ivory */
-    --on-gold:#0F172A;
-    --navy:#0F172A;
-    --on-navy:#F6F2E2;
-    --on-navy-soft:#C9CDD8;
-    --line:rgba(15,23,42,.15);
-    --ph:#E9E6D2;
-    --serif:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-    --sans:'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --bg:#0B1220; --surface:#121B30; --ink:#F3EFDC; --ink-soft:#B6BCCB;
-      --gold:#D4A94A; --gold-text:#E2BB62; --navy:#060B16; --line:rgba(243,239,220,.17); --ph:#16213A;
-      color-scheme:dark;
-    }
-  }
-  :root[data-theme="dark"]{
-    --bg:#0B1220; --surface:#121B30; --ink:#F3EFDC; --ink-soft:#B6BCCB;
-    --gold:#D4A94A; --gold-text:#E2BB62; --navy:#060B16; --line:rgba(243,239,220,.17); --ph:#16213A;
-    color-scheme:dark;
-  }
-
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
-  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
-  img{max-width:100%;display:block}
-  a{color:inherit}
-  h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;margin:0;text-wrap:balance}
-  p{margin:0}
-  :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-
-  body[data-lang="fr"] .en{display:none!important}
-  body[data-lang="en"] .fr{display:none!important}
-
-  .wrap{max-width:1160px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-  .label{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-text);font-weight:600}
-  section{padding-block:96px}
-  section.tight{padding-block:64px}
-  .band{background:var(--surface);border-block:1px solid var(--line)}
-  .head{max-width:60ch;margin-bottom:44px;display:grid;gap:12px}
-  .head h2{font-size:clamp(32px,4.4vw,50px)}
-  .head p{color:var(--ink-soft)}
-
-  .btn{display:inline-block;font:600 14.5px/1 var(--sans);letter-spacing:.03em;padding:15px 26px;text-decoration:none;border:1px solid transparent;cursor:pointer}
-  .btn-gold{background:var(--gold);color:var(--on-gold)}
-  .btn-gold:hover{filter:brightness(1.08)}
-  .btn-ghost{border-color:rgba(246,242,226,.5);color:var(--on-navy)}
-  .btn-ghost:hover{border-color:var(--on-navy)}
-  .btn-line{border-color:var(--line);color:var(--ink)}
-  .btn-line:hover{border-color:var(--gold)}
-
-  /* photo frames */
-  .ph{position:relative;background:var(--ph);overflow:hidden;margin:0}
-  .ph img{width:100%;height:100%;object-fit:cover}
-  .r43{aspect-ratio:4/3}
-  .r11{aspect-ratio:1/1}
-
-  /* header */
-  header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
-  .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:14px}
-  .mark{font-family:var(--serif);font-size:25px;font-weight:600;text-decoration:none;white-space:nowrap}
-  nav.links{display:flex;gap:28px}
-  nav.links a{font-size:14.5px;text-decoration:none;color:var(--ink-soft)}
-  nav.links a:hover{color:var(--ink)}
-  .tools{display:flex;align-items:center;gap:16px}
-  .lang{display:flex;font-size:13px}
-  .lang button{background:none;border:0;font:inherit;color:var(--ink-soft);padding:6px 8px;cursor:pointer}
-  .lang button[aria-pressed="true"]{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px}
-  .burger{display:none;background:none;border:1px solid var(--line);color:var(--ink);font:500 13.5px var(--sans);padding:9px 14px;cursor:pointer}
-  .menu{border-top:1px solid var(--line);padding-block:8px 18px}
-  .menu a{display:block;padding:13px 0;font-family:var(--serif);font-size:26px;text-decoration:none;border-bottom:1px solid var(--line)}
-
-  /* hero */
-  .hero{position:relative;background:var(--navy);color:var(--on-navy);isolation:isolate}
-  .hero .ph{position:absolute;inset:0;z-index:-2;background:var(--navy)}
-  .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,23,42,.35) 0%,rgba(15,23,42,.62) 55%,rgba(15,23,42,.88) 100%)}
-  .hero-in{padding-block:120px 72px;display:grid;gap:22px;max-width:760px}
-  .hero .label{color:#E4C06A}
-  .hero h1{font-size:clamp(44px,7vw,84px)}
-  .hero p.lede{font-size:19px;color:var(--on-navy-soft);max-width:52ch}
-  .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px}
-
-  /* facts */
-  .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-  .fact{padding:34px 20px;border-right:1px solid var(--line);text-align:left}
-  .fact:last-child{border-right:0}
-  .fact b{display:block;font-family:var(--serif);font-weight:500;font-size:46px;line-height:1}
-  .fact span{display:block;margin-top:8px;font-size:13.5px;color:var(--ink-soft)}
-
-  /* why */
-  .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-  .why h3{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
-  .why p{color:var(--ink-soft)}
-
-  /* intro */
-  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
-  .split h2{font-size:clamp(32px,4.4vw,50px);margin-block:12px 20px}
-  .split p+p{margin-top:16px}
-  .split p{color:var(--ink-soft)}
-
-  /* mosaic */
-  .mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-  .mosaic .ph{aspect-ratio:4/3}
-  .mosaic .wide{grid-column:span 2}
-
-  /* rooms */
-  .room{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding-block:44px;border-top:1px solid var(--line)}
-  .room:first-of-type{border-top:0;padding-top:0}
-  .room.flip .ph{order:2}
-  .room h3{font-size:clamp(30px,3.6vw,42px);margin-block:10px 14px}
-  .room p{color:var(--ink-soft)}
-  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
-  .tags span{font-size:12.5px;padding:6px 12px;border:1px solid var(--line);color:var(--ink-soft)}
-
-  /* facilities */
-  .fac{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-  .fac h3{font-size:28px;margin-bottom:12px}
-  .fac ul{list-style:none;margin:0;padding:0}
-  .fac li{padding:9px 0;border-bottom:1px solid var(--line);color:var(--ink-soft);font-size:15.5px}
-  .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-bottom:56px}
-  .two h3{font-size:clamp(30px,3.6vw,42px);margin-bottom:12px}
-  .two p{color:var(--ink-soft)}
-  .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:56px}
-  .strip .ph{aspect-ratio:4/3}
-
-  /* rates */
-  .rates{list-style:none;margin:0;padding:0;max-width:760px}
-  .rates li{display:flex;justify-content:space-between;gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
-  .rates li span:last-child{font-family:var(--serif);font-size:26px;white-space:nowrap;font-variant-numeric:tabular-nums}
-  .specials{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:44px;max-width:900px}
-  .specials h3{font-size:26px;margin-bottom:8px}
-  .specials p{color:var(--ink-soft)}
-  .note{margin-top:28px;color:var(--ink-soft);font-size:15px}
-
-  /* availability */
-  .cal{position:relative;aspect-ratio:16/10;min-height:420px;background:var(--surface);border:1px solid var(--line)}
-  .cal iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
-  .cal .fallback{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px;color:var(--ink-soft);gap:6px}
-
-  /* reviews */
-  .reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-  .review blockquote{margin:0;font-family:var(--serif);font-size:23px;line-height:1.35}
-  .review cite{display:block;margin-top:16px;font-style:normal;font-size:13.5px;color:var(--gold-text);letter-spacing:.06em;text-transform:uppercase;font-weight:600}
-
-  /* location */
-  dl.facts2{margin:24px 0 0;display:grid}
-  dl.facts2 div{display:flex;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px}
-  dl.facts2 dt{min-width:130px;color:var(--ink-soft)}
-  dl.facts2 dd{margin:0}
-
-  /* contact */
-  .contact{background:var(--navy);color:var(--on-navy);text-align:center;padding-block:96px}
-  .contact h2{font-size:clamp(34px,5vw,58px);margin-block:12px 14px}
-  .contact .label{color:#E4C06A}
-  .contact p{color:var(--on-navy-soft)}
-  .ways{display:flex;justify-content:center;gap:12px 40px;flex-wrap:wrap;margin-top:34px;font-size:16px}
-  .ways a{text-decoration:none;border-bottom:1px solid rgba(246,242,226,.4);padding-bottom:2px;overflow-wrap:anywhere}
-  .ways a:hover{border-color:var(--on-navy)}
-  footer{padding-block:30px;font-size:13.5px;color:var(--ink-soft)}
-  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-
-  @media (max-width:900px){
-    nav.links,.tools .btn{display:none}
-    .burger{display:block}
-    section{padding-block:68px}
-    .split,.room,.two,.specials{grid-template-columns:1fr;gap:28px}
-    .room.flip .ph{order:0}
-    .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .fact:nth-child(2){border-right:0}
-    .fact:nth-child(-n+2){border-bottom:1px solid var(--line)}
-    .mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .fac,.reviews,.strip,.why{grid-template-columns:1fr}
-    .strip{gap:10px}
-    .hero-in{padding-block:84px 52px}
-    .rates li span:last-child{font-size:22px}
-  }
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Chalet Le Grand Fromage","description":"Self-catering Chalet and Studio in Valberg, sleeping 2 to 15.","telephone":"+33677040077","address":{"@type":"PostalAddress","streetAddress":"12 Rue Saint-Jean","addressLocality":"Valberg, Péone","postalCode":"06470","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":44.0996,"longitude":6.9285},"image":"https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/Snowy_Chalet2-1920w.jpg"}
+{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Chalet Le Grand Fromage","description":"Self-catering Chalet and Studio in Valberg, sleeping 2 to 15.","url":"https://www.lgfchalets.co.uk/","telephone":"+33677040077","address":{"@type":"PostalAddress","streetAddress":"12 Rue Saint-Jean","addressLocality":"Valberg, Péone","postalCode":"06470","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":44.0996,"longitude":6.9285},"image":"https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/Snowy_Chalet2-1920w.jpg"}
 </script>
 </head>
 <body data-lang="en">
 <header class="site">
   <div class="wrap">
     <div class="bar">
-      <a class="mark" href="#top">Le Grand Fromage</a>
-      <nav class="links" aria-label="Main">
-        <a href="#rooms"><span class="en">Rooms</span><span class="fr">Chambres</span></a>
-        <a href="#facilities"><span class="en">Facilities</span><span class="fr">Prestations</span></a>
-        <a href="#rates"><span class="en">Rates</span><span class="fr">Tarifs</span></a>
-        <a href="#availability"><span class="en">Availability</span><span class="fr">Disponibilités</span></a>
-        <a href="#location"><span class="en">Location</span><span class="fr">Situation</span></a>
-      </nav>
+      <a class="mark" href="index.html">Le Grand Fromage</a>
+      <nav class="main" aria-label="Main"><ul><li class="on"><a href="index.html" aria-current="page"><span class="en">Home</span><span class="fr">Accueil</span></a></li><li class="dd"><button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true"><span class="en">The Chalet</span><span class="fr">Le Chalet</span></button><ul class="sub"><li><a href="chalet.html"><span class="en">Chalet</span><span class="fr">Chalet</span></a></li><li><a href="studio.html"><span class="en">Studio</span><span class="fr">Studio</span></a></li><li><a href="rooms.html"><span class="en">Rooms</span><span class="fr">Chambres</span></a></li></ul></li><li><a href="rates.html"><span class="en">Rates</span><span class="fr">Tarifs</span></a></li><li><a href="availability.html"><span class="en">Availability</span><span class="fr">Disponibilités</span></a></li><li class="dd"><button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true"><span class="en">Practical info</span><span class="fr">Infos pratiques</span></button><ul class="sub"><li><a href="getting-there.html"><span class="en">Getting there</span><span class="fr">Accès</span></a></li><li><a href="valberg.html"><span class="en">Valberg</span><span class="fr">Valberg</span></a></li><li><a href="faq.html"><span class="en">FAQ</span><span class="fr">FAQ</span></a></li></ul></li><li><a href="contact.html"><span class="en">Contact</span><span class="fr">Contact</span></a></li></ul></nav>
       <div class="tools">
         <div class="lang" role="group" aria-label="Language">
           <button type="button" data-set="en" aria-pressed="true">EN</button>
           <button type="button" data-set="fr" aria-pressed="false">FR</button>
         </div>
-        <a class="btn btn-gold" href="#availability"><span class="en">Check dates</span><span class="fr">Voir les dates</span></a>
         <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="en">Menu</span><span class="fr">Menu</span></button>
       </div>
     </div>
-    <div class="menu" id="menu" hidden>
-      <a href="#rooms"><span class="en">Rooms</span><span class="fr">Chambres</span></a>
-      <a href="#facilities"><span class="en">Facilities</span><span class="fr">Prestations</span></a>
-      <a href="#rates"><span class="en">Rates</span><span class="fr">Tarifs</span></a>
-      <a href="#availability"><span class="en">Availability</span><span class="fr">Disponibilités</span></a>
-      <a href="#location"><span class="en">Location</span><span class="fr">Situation</span></a>
-      <a href="#contact"><span class="en">Contact</span><span class="fr">Contact</span></a>
-    </div>
+    <div class="menu" id="menu" hidden><a href="index.html" aria-current="page"><span class="en">Home</span><span class="fr">Accueil</span></a><span class="gt"><span class="en">The Chalet</span><span class="fr">Le Chalet</span></span><div class="sublinks"><a href="chalet.html"><span class="en">Chalet</span><span class="fr">Chalet</span></a><a href="studio.html"><span class="en">Studio</span><span class="fr">Studio</span></a><a href="rooms.html"><span class="en">Rooms</span><span class="fr">Chambres</span></a></div><a href="rates.html"><span class="en">Rates</span><span class="fr">Tarifs</span></a><a href="availability.html"><span class="en">Availability</span><span class="fr">Disponibilités</span></a><span class="gt"><span class="en">Practical info</span><span class="fr">Infos pratiques</span></span><div class="sublinks"><a href="getting-there.html"><span class="en">Getting there</span><span class="fr">Accès</span></a><a href="valberg.html"><span class="en">Valberg</span><span class="fr">Valberg</span></a><a href="faq.html"><span class="en">FAQ</span><span class="fr">FAQ</span></a></div><a href="contact.html"><span class="en">Contact</span><span class="fr">Contact</span></a></div>
   </div>
 </header>
+<main id="top" class="page">
 
-<main id="top">
-
-<!-- HERO -->
 <div class="hero">
-  <figure class="ph"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/IMG_0721-1920w.jpg" width="1920" height="1440" alt="Snowy ski piste beside a lake above Valberg" data-fr="Piste enneigée au bord d'un lac au-dessus de Valberg" fetchpriority="high" decoding="async" onerror="this.remove()"></figure>
+  <figure class="ph"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/IMG_0721-1920w.jpg" width="1920" height="1440" alt="Snowy ski piste beside a lake above Valberg" data-fr="Piste enneigée au bord d&#x27;un lac au-dessus de Valberg" fetchpriority="high" decoding="async" onerror="this.remove()"></figure>
   <div class="wrap">
     <div class="hero-in">
       <p class="label"><span class="en">Valberg · Alpes d'Azur</span><span class="fr">Valberg · Alpes d'Azur</span></p>
       <h1><span class="en">Room for everyone, with the slopes right in front of you</span><span class="fr">De la place pour tous, avec les pistes sous les yeux</span></h1>
       <p class="lede"><span class="en">A timber chalet and adjoining studio with space for up to 15, three balconies facing the slopes and the lift 400 m away. Ski in winter, hike and golf in summer.</span><span class="fr">Un chalet en bois et son studio attenant pour jusqu'à 15 personnes, trois balcons face aux pistes et la remontée à 400 m. Ski en hiver, randonnée et golf en été.</span></p>
       <div class="cta-row">
-        <a class="btn btn-gold" href="#availability"><span class="en">Check availability</span><span class="fr">Vérifier les disponibilités</span></a>
-        <a class="btn btn-ghost" href="#rooms"><span class="en">See the rooms</span><span class="fr">Voir les chambres</span></a>
+        <a class="btn btn-gold" href="availability.html"><span class="en">Check availability</span><span class="fr">Vérifier les disponibilités</span></a>
+        <a class="btn btn-ghost" href="chalet.html"><span class="en">Explore the chalet</span><span class="fr">Découvrir le chalet</span></a>
       </div>
     </div>
   </div>
 </div>
 
-<!-- FACTS -->
 <div class="band">
   <div class="wrap facts">
     <div class="fact"><b>15</b><span><span class="en">guests across Chalet and Studio</span><span class="fr">personnes, Chalet et Studio réunis</span></span></div>
@@ -264,233 +62,40 @@
   </div>
 </div>
 
-<!-- WHY GUESTS CHOOSE US -->
 <section class="tight">
   <div class="wrap">
     <div class="why">
-      <div>
-        <h3><span class="en">Room for everyone</span><span class="fr">De la place pour tous</span></h3>
-        <p><span class="en">Sleeps 2 to 15 across the Chalet and the Studio. Book one or both for a big group, and each keeps its own kitchen and privacy.</span><span class="fr">De 2 à 15 personnes entre le Chalet et le Studio. Réservez l'un ou les deux pour un grand groupe, chacun avec sa cuisine et son intimité.</span></p>
-      </div>
-      <div>
-        <h3><span class="en">An easy walk to the lift</span><span class="fr">À pied jusqu'aux pistes</span></h3>
-        <p><span class="en">400 m from the Garibeuil lift, and close to the bakers, bars and shops, as our guests tell us.</span><span class="fr">À 400 m de la remontée de Garibeuil, et près de la boulangerie, des bars et des commerces, comme nous le disent nos hôtes.</span></p>
-      </div>
-      <div>
-        <h3><span class="en">A holiday in every season</span><span class="fr">Des vacances en toute saison</span></h3>
-        <p><span class="en">56 pistes and 90 km of skiing in winter. Hiking, cycling, kayaking, golf and summer luge when the snow goes.</span><span class="fr">56 pistes et 90 km de ski l'hiver. Randonnée, vélo, kayak, golf et luge d'été quand la neige fond.</span></p>
-      </div>
+      <div><h3><span class="en">Room for everyone</span><span class="fr">De la place pour tous</span></h3><p><span class="en">Sleeps 2 to 15 across the Chalet and the Studio. Book one or both for a big group, and each keeps its own kitchen and privacy.</span><span class="fr">De 2 à 15 personnes entre le Chalet et le Studio. Réservez l'un ou les deux pour un grand groupe, chacun avec sa cuisine et son intimité.</span></p></div>
+      <div><h3><span class="en">An easy walk to the lift</span><span class="fr">À pied jusqu'aux pistes</span></h3><p><span class="en">400 m from the Garibeuil lift, and close to the bakers, bars and shops, as our guests tell us.</span><span class="fr">À 400 m de la remontée de Garibeuil, et près de la boulangerie, des bars et des commerces, comme nous le disent nos hôtes.</span></p></div>
+      <div><h3><span class="en">A holiday in every season</span><span class="fr">Des vacances en toute saison</span></h3><p><span class="en">56 pistes and 90 km of skiing in winter. Hiking, cycling, kayaking, golf and summer luge when the snow goes.</span><span class="fr">56 pistes et 90 km de ski l'hiver. Randonnée, vélo, kayak, golf et luge d'été quand la neige fond.</span></p></div>
     </div>
   </div>
 </section>
 
-<!-- INTRO -->
-<section>
-  <div class="wrap split">
-    <div>
-      <p class="label"><span class="en">Valberg</span><span class="fr">Valberg</span></p>
-      <h2><span class="en">The heart of the Azure Alps</span><span class="fr">Au cœur des Alpes d'Azur</span></h2>
-      <p class="en">This unspoilt, tranquil region is a year-round destination. In winter up to 56 ski runs open daily, covering 90 km, with at least 85% snow coverage guaranteed by 400 snow cannons. In summer there is cycling, hiking, swimming, kayaking, angling, rock climbing, quad biking, summer luge, pony trekking and white-water rafting. If that is all too energetic, you can put your feet up instead.</p>
-      <p class="fr">Cette région tranquille et préservée se visite toute l'année. En hiver, jusqu'à 56 pistes sont ouvertes chaque jour sur 90 km, avec au moins 85% d'enneigement garanti par 400 canons à neige. En été : vélo, randonnée, natation, kayak, pêche, escalade, quad, luge d'été, poney et rafting. Et si tout cela est trop énergique, il reste le repos.</p>
-    </div>
-    <figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/Snowy_Chalet2-1920w.jpg" width="640" height="480" alt="The Chalet under snow, with balconies on every level" data-fr="Le Chalet sous la neige, avec ses balcons à chaque niveau" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-  </div>
-</section>
-
-<!-- MOSAIC -->
-<section class="tight band" aria-label="Photos">
-  <div class="wrap">
-    <div class="mosaic">
-      <figure class="ph wide"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/Chalet_Exterior_1-1920w.jpg" width="567" height="425" alt="The Chalet in summer, timber balconies above a lawn" data-fr="Le Chalet en été, balcons en bois au-dessus de la pelouse" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <figure class="ph"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/The_View_South_1-1920w.jpg" width="886" height="664" alt="Snow-covered chalet roofs with the mountains behind" data-fr="Toits enneigés et montagnes en arrière-plan" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <figure class="ph"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/steffan36-2880w.jpg" width="600" height="450" alt="Chalet facade with three levels of balconies" data-fr="Façade du Chalet avec trois niveaux de balcons" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <figure class="ph"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/mountains3-1920w.jpg" width="640" height="480" alt="Open ski slopes and larch trees" data-fr="Pistes dégagées et mélèzes" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <figure class="ph"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/b37a5b50-f5f2-48de-9ebd-856517c13b19-1920w.jpg" width="1024" height="768" alt="Orange and violet sunset over the mountain ridge" data-fr="Coucher de soleil orange et violet sur la crête" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <figure class="ph wide"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/Snowy_Sapet_6-1920w.jpg" width="1920" height="1440" alt="Valberg village in fresh snow" data-fr="Le village de Valberg sous la neige fraîche" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ROOMS -->
-<section id="rooms">
+<section class="band">
   <div class="wrap">
     <div class="head">
-      <p class="label"><span class="en">Rooms</span><span class="fr">Chambres</span></p>
-      <h2><span class="en">Every room is different</span><span class="fr">Chaque chambre est différente</span></h2>
-      <p><span class="en">The interlinked Chalet and Studio sleep 2 to 15. Booked separately, each keeps its own privacy: the Chalet takes up to 11, the Studio up to 4.</span><span class="fr">Le Chalet et le Studio, reliés, accueillent de 2 à 15 personnes. Réservés séparément, chacun garde son intimité : jusqu'à 11 au Chalet, jusqu'à 4 au Studio.</span></p>
+      <p class="label"><span class="en">Explore</span><span class="fr">Découvrir</span></p>
+      <h2><span class="en">Everything you need to plan your stay</span><span class="fr">Tout pour préparer votre séjour</span></h2>
     </div>
-
-    <article class="room">
-      <figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/bedroom_1_a-2880w.jpg" width="567" height="425" alt="Roquefort bedroom with wooden beds and red striped linen" data-fr="Chambre Roquefort, lits en bois et linge rayé rouge" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <div>
-        <p class="label"><span class="en">Chalet</span><span class="fr">Chalet</span></p>
-        <h3>Chambre Roquefort</h3>
-        <p><span class="en">Two single beds, with room to add a third pop-up bed. Fitted wardrobes and a private balcony with views of the ski slopes.</span><span class="fr">Deux lits simples, avec possibilité d'ajouter un troisième lit d'appoint. Armoires encastrées et balcon privé avec vue sur les pistes.</span></p>
-        <div class="tags"><span><span class="en">2 single beds</span><span class="fr">2 lits simples</span></span><span><span class="en">+1 pop-up bed</span><span class="fr">+1 lit d'appoint</span></span><span><span class="en">Private balcony</span><span class="fr">Balcon privé</span></span></div>
-      </div>
-    </article>
-
-    <article class="room flip">
-      <figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/bedrooom_2-41643aed-2880w.jpg" width="425" height="567" alt="Brie bedroom with bunk beds under a pine ceiling" data-fr="Chambre Brie, lits superposés sous un plafond en pin" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <div>
-        <p class="label"><span class="en">Chalet</span><span class="fr">Chalet</span></p>
-        <h3>Chambre Brie</h3>
-        <p><span class="en">Bunk beds plus one single bed, with room for two pop-up beds. Fitted wardrobes and access to a balcony with fabulous views. A good room for children's sleepovers.</span><span class="fr">Lits superposés et un lit simple, avec deux lits d'appoint possibles. Armoires encastrées et accès à un balcon avec vue superbe. Idéale pour les pyjama-parties des enfants.</span></p>
-        <div class="tags"><span><span class="en">Bunk beds</span><span class="fr">Lits superposés</span></span><span><span class="en">+1 single</span><span class="fr">+1 lit simple</span></span><span><span class="en">+2 pop-up beds</span><span class="fr">+2 lits d'appoint</span></span></div>
-      </div>
-    </article>
-
-    <article class="room">
-      <figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/bedroom_3-2880w.jpg" width="1181" height="886" alt="Caprice des Dieux bedroom with a double bed and striped linen" data-fr="Chambre Caprice des Dieux, lit double et linge rayé" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <div>
-        <p class="label"><span class="en">Chalet</span><span class="fr">Chalet</span></p>
-        <h3>Chambre Caprice des Dieux</h3>
-        <p><span class="en">One double bed, with room to add a pop-up bed. Fitted wardrobes, a Velux window and access to a balcony with fabulous views.</span><span class="fr">Un lit double, avec possibilité d'ajouter un lit d'appoint. Armoires encastrées, fenêtre de toit et accès à un balcon avec vue superbe.</span></p>
-        <div class="tags"><span><span class="en">Double bed</span><span class="fr">Lit double</span></span><span><span class="en">+1 pop-up bed</span><span class="fr">+1 lit d'appoint</span></span><span><span class="en">Velux window</span><span class="fr">Fenêtre de toit</span></span></div>
-      </div>
-    </article>
-
-    <article class="room flip">
-      <figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/The_Chalet_Kitchen-716ce081-2880w.jpg" width="567" height="425" alt="Chalet kitchen with a breakfast bar and wooden stools" data-fr="Cuisine du Chalet avec bar et tabourets en bois" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <div>
-        <p class="label"><span class="en">Chalet</span><span class="fr">Chalet</span></p>
-        <h3><span class="en">Kitchen</span><span class="fr">Cuisine</span></h3>
-        <p><span class="en">Oven and hob with extractor fan, microwave, raclette set, dishwasher, fridge-freezer, toaster and coffee machine.</span><span class="fr">Four et plaque de cuisson avec hotte, micro-ondes, appareil à raclette, lave-vaisselle, réfrigérateur-congélateur, grille-pain et cafetière.</span></p>
-      </div>
-    </article>
-
-    <article class="room">
-      <figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/IMG_4454-2880w.jpg" width="1920" height="2560" alt="Chalet lounge with red sofas and tall windows" data-fr="Salon du Chalet, canapés rouges et grandes fenêtres" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <div>
-        <p class="label"><span class="en">Chalet</span><span class="fr">Chalet</span></p>
-        <h3><span class="en">Lounge</span><span class="fr">Salon</span></h3>
-        <p><span class="en">A sofa and a sofa bed, with a screen for overnight privacy. TV, DVD and Wi-Fi, plus great views through the windows.</span><span class="fr">Un canapé et un canapé-lit, séparés par un paravent pour préserver l'intimité la nuit. Télévision, lecteur DVD et Wi-Fi, avec une vue imprenable par les grandes fenêtres.</span></p>
-      </div>
-    </article>
-
-    <article class="room flip">
-      <figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/The_Studio_Lounge_And_Kitchen-2880w.jpg" width="1024" height="768" alt="Studio living area with kitchen behind" data-fr="Séjour du Studio avec la cuisine en arrière-plan" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <div>
-        <p class="label"><span class="en">Studio</span><span class="fr">Studio</span></p>
-        <h3><span class="en">Studio living area</span><span class="fr">Séjour du Studio</span></h3>
-        <p><span class="en">A kitchen, bathroom, double sofa bed and single sofa bed, plus bunk beds in a separate area that can be screened off.</span><span class="fr">Une cuisine, une salle de bains, un canapé-lit double et un canapé-lit simple, ainsi que des lits superposés dans un espace séparé que l'on peut dissimuler.</span></p>
-        <div class="tags"><span><span class="en">Sleeps up to 4</span><span class="fr">Jusqu'à 4 personnes</span></span></div>
-      </div>
-    </article>
-
-    <article class="room">
-      <figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/alcove_stagur-2880w.jpg" width="1920" height="1440" alt="Bunk-bed alcove in the Studio" data-fr="Alcôve avec lits superposés dans le Studio" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <div>
-        <p class="label"><span class="en">Studio</span><span class="fr">Studio</span></p>
-        <h3>Alcove St Agur</h3>
-        <p><span class="en">An area that can be screened off for privacy, with bunk beds. Ideal for children, and a space saver that leaves more room in the main living area if only two adults are staying.</span><span class="fr">Un espace que l'on peut isoler, avec lits superposés. Idéal pour les enfants, et un gain de place qui libère le séjour si deux adultes seulement occupent le Studio.</span></p>
-      </div>
-    </article>
+    <div class="cards">
+      <a class="card" href="chalet.html"><figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/Snowy_Chalet2-1920w.jpg" width="640" height="480" alt="The Chalet under snow, with balconies on every level" data-fr="Le Chalet sous la neige, avec ses balcons à chaque niveau" loading="lazy" decoding="async" onerror="this.remove()"></figure><div class="t"><h3><span class="en">The Chalet</span><span class="fr">Le Chalet</span></h3><p><span class="en">Timber-framed, up to 11 guests, balconies facing the slopes.</span><span class="fr">Chalet à pans de bois, jusqu'à 11 personnes, balcons face aux pistes.</span></p><span class="more"><span class="en">Discover</span><span class="fr">Découvrir</span> →</span></div></a><a class="card" href="studio.html"><figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/The_Studio_Lounge_And_Kitchen-2880w.jpg" width="1024" height="768" alt="Studio living area with kitchen behind" data-fr="Séjour du Studio avec la cuisine en arrière-plan" loading="lazy" decoding="async" onerror="this.remove()"></figure><div class="t"><h3><span class="en">The Studio</span><span class="fr">Le Studio</span></h3><p><span class="en">Interlinked with the Chalet, with its own kitchen. Up to 4 guests.</span><span class="fr">Relié au Chalet, avec sa propre cuisine. Jusqu'à 4 personnes.</span></p><span class="more"><span class="en">Discover</span><span class="fr">Découvrir</span> →</span></div></a><a class="card" href="rooms.html"><figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/bedroom_3-2880w.jpg" width="1181" height="886" alt="Caprice des Dieux bedroom with a double bed and striped linen" data-fr="Chambre Caprice des Dieux, lit double et linge rayé" loading="lazy" decoding="async" onerror="this.remove()"></figure><div class="t"><h3><span class="en">Rooms</span><span class="fr">Chambres</span></h3><p><span class="en">Three bedrooms, each different, with views from the balconies.</span><span class="fr">Trois chambres, chacune différente, avec vue depuis les balcons.</span></p><span class="more"><span class="en">Discover</span><span class="fr">Découvrir</span> →</span></div></a><a class="card w" href="valberg.html"><figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/mountains3-1920w.jpg" width="640" height="480" alt="Open ski slopes and larch trees" data-fr="Pistes dégagées et mélèzes" loading="lazy" decoding="async" onerror="this.remove()"></figure><div class="t"><h3><span class="en">Valberg</span><span class="fr">Valberg</span></h3><p><span class="en">56 pistes in winter, hiking, golf and water sports in summer.</span><span class="fr">56 pistes l'hiver, randonnée, golf et sports d'eau l'été.</span></p><span class="more"><span class="en">Discover</span><span class="fr">Découvrir</span> →</span></div></a><a class="card w" href="getting-there.html"><figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/Snowy_Sapet_6-1920w.jpg" width="1920" height="1440" alt="Valberg village in fresh snow" data-fr="Le village de Valberg sous la neige fraîche" loading="lazy" decoding="async" onerror="this.remove()"></figure><div class="t"><h3><span class="en">Getting there</span><span class="fr">Accès</span></h3><p><span class="en">Address, parking and how to reach the chalet.</span><span class="fr">Adresse, parking et accès au chalet.</span></p><span class="more"><span class="en">Discover</span><span class="fr">Découvrir</span> →</span></div></a>
+    </div>
   </div>
 </section>
 
-<!-- FACILITIES -->
-<section id="facilities" class="band">
+<section class="cta">
   <div class="wrap">
-    <div class="two">
-      <div>
-        <p class="label"><span class="en">Relax</span><span class="fr">Se détendre</span></p>
-        <h3><span class="en">Valberg, any time of year</span><span class="fr">Valberg, en toute saison</span></h3>
-        <p><span class="en">For pure air, for activities, for relaxation, for company and for solitude.</span><span class="fr">Pour l'air pur, les activités, la détente, la compagnie et la solitude.</span></p>
-      </div>
-      <div>
-        <p class="label"><span class="en">Revive</span><span class="fr">Se ressourcer</span></p>
-        <h3><span class="en">Built from Canadian spruce</span><span class="fr">Construit en épicéa canadien</span></h3>
-        <p><span class="en">A timber-framed chalet, engineered and constructed from Canadian spruce. A little English twist in a beautiful French resort.</span><span class="fr">Un chalet à pans de bois, conçu et construit en épicéa canadien. Une petite touche anglaise dans une belle station française.</span></p>
-      </div>
-    </div>
-    <div class="fac">
-      <div>
-        <h3><span class="en">Kitchen</span><span class="fr">Cuisine</span></h3>
-        <ul>
-          <li><span class="en">Oven, hob and extractor fan</span><span class="fr">Four, plaque et hotte</span></li>
-          <li><span class="en">Microwave and raclette set</span><span class="fr">Micro-ondes et appareil à raclette</span></li>
-          <li><span class="en">Dishwasher and fridge-freezer</span><span class="fr">Lave-vaisselle et réfrigérateur-congélateur</span></li>
-          <li><span class="en">Toaster and coffee machine</span><span class="fr">Grille-pain et cafetière</span></li>
-        </ul>
-      </div>
-      <div>
-        <h3><span class="en">Living</span><span class="fr">Séjour</span></h3>
-        <ul>
-          <li><span class="en">Wi-Fi throughout</span><span class="fr">Wi-Fi partout</span></li>
-          <li><span class="en">TV and DVD</span><span class="fr">Télévision et lecteur DVD</span></li>
-          <li><span class="en">Highchairs and travel cots</span><span class="fr">Chaises hautes et lits parapluie</span></li>
-          <li><span class="en">Fitted wardrobes</span><span class="fr">Armoires encastrées</span></li>
-        </ul>
-      </div>
-      <div>
-        <h3><span class="en">Outside</span><span class="fr">Extérieur</span></h3>
-        <ul>
-          <li><span class="en">Three balconies</span><span class="fr">Trois balcons</span></li>
-          <li><span class="en">Terrace and lawns</span><span class="fr">Terrasse et pelouses</span></li>
-          <li><span class="en">Plenty of parking</span><span class="fr">Nombreuses places de parking</span></li>
-          <li><span class="en">Ski, snowboard, golf, horse riding, climbing</span><span class="fr">Ski, snowboard, golf, équitation, escalade</span></li>
-        </ul>
-      </div>
-    </div>
-    <div class="strip">
-      <figure class="ph"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/1458697_10154641726595164_7923207248933710761_n-1920w.jpg" width="604" height="455" alt="A snowboarder on a wide, empty piste" data-fr="Un snowboardeur sur une large piste déserte" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <figure class="ph"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/IMG_0609-1920w.JPG" width="1920" height="1440" alt="A skier on a mountain piste with peaks behind" data-fr="Un skieur sur une piste de montagne, sommets en arrière-plan" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <figure class="ph"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/Approaching_The_Third_Hole-1920w.jpg" width="720" height="540" alt="A golfer on the mountain course in summer" data-fr="Un golfeur sur le parcours de montagne en été" loading="lazy" decoding="async" onerror="this.remove()"></figure>
+    <p class="label"><span class="en">Book</span><span class="fr">Réserver</span></p>
+    <h2><span class="en">Check the calendar</span><span class="fr">Consultez le calendrier</span></h2>
+    <p><span class="en">See which weeks are free, look at the rates, then write to us to confirm.</span><span class="fr">Voyez quelles semaines sont libres, consultez les tarifs, puis écrivez-nous pour confirmer.</span></p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="availability.html"><span class="en">Check availability</span><span class="fr">Vérifier les disponibilités</span></a>
+      <a class="btn btn-ghost" href="rates.html"><span class="en">See the rates</span><span class="fr">Voir les tarifs</span></a>
     </div>
   </div>
 </section>
 
-<!-- RATES -->
-<section id="rates">
-  <div class="wrap">
-    <div class="head">
-      <p class="label"><span class="en">Rates</span><span class="fr">Tarifs</span></p>
-      <h2><span class="en">Prices by the week</span><span class="fr">Prix à la semaine</span></h2>
-      <p><span class="en">The price depends on the time of year.</span><span class="fr">Le prix dépend de la période de l'année.</span></p>
-    </div>
-    <ul class="rates">
-      <li><span><span class="en">Chalet</span><span class="fr">Chalet</span></span><span>€1,000 – €2,500</span></li>
-      <li><span><span class="en">Studio</span><span class="fr">Studio</span></span><span>€260 – €650</span></li>
-      <li><span><span class="en">Chalet and Studio combined</span><span class="fr">Chalet et Studio combinés</span></span><span>€1,180 – €2,950</span></li>
-    </ul>
-    <div class="specials">
-      <div>
-        <p class="label"><span class="en">Summer</span><span class="fr">Été</span></p>
-        <h3><span class="en">Second week half price</span><span class="fr">Deuxième semaine à moitié prix</span></h3>
-        <p><span class="en">Book an extra week in the summer season and get 50% off the rental price of that week.</span><span class="fr">Réservez une semaine supplémentaire en été et bénéficiez de 50% de réduction sur le prix de cette semaine.</span></p>
-      </div>
-      <div>
-        <p class="label"><span class="en">Winter</span><span class="fr">Hiver</span></p>
-        <h3><span class="en">Winter weekends</span><span class="fr">Week-ends d'hiver</span></h3>
-        <p><span class="en">Two nights in the ski season for €1,000 in the Chalet, or €1,200 for the whole property.</span><span class="fr">Deux nuits en saison de ski pour €1 000 au Chalet, ou €1 200 pour l'ensemble de la propriété.</span></p>
-      </div>
-    </div>
-    <p class="note"><span class="en">Other durations? Get in touch and we will sort something out.</span><span class="fr">Une autre durée ? Contactez-nous, nous trouverons une solution.</span></p>
-  </div>
-</section>
-
-<!-- AVAILABILITY -->
-<section id="availability" class="band">
-  <div class="wrap">
-    <div class="head">
-      <p class="label"><span class="en">Availability</span><span class="fr">Disponibilités</span></p>
-      <h2><span class="en">Check the calendar</span><span class="fr">Consultez le calendrier</span></h2>
-      <p><span class="en">Booked dates are marked. If the week you want is free, write to us to confirm and reserve it.</span><span class="fr">Les dates réservées sont indiquées. Si la semaine souhaitée est libre, écrivez-nous pour confirmer et réserver.</span></p>
-    </div>
-    <div class="cal">
-      <div class="fallback">
-        <b class="en">The calendar appears here once your Google Calendar is connected.</b>
-        <b class="fr">Le calendrier s'affiche ici une fois votre Google Agenda connecté.</b>
-        <span class="en">Until then, email us to check dates.</span>
-        <span class="fr">En attendant, écrivez-nous pour vérifier les dates.</span>
-      </div>
-      <iframe src="https://calendar.google.com/calendar/embed?src=YOUR_CALENDAR_ID%40group.calendar.google.com&ctz=Europe%2FParis&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&mode=MONTH" title="Availability calendar" loading="lazy"></iframe>
-    </div>
-  </div>
-</section>
-
-<!-- REVIEWS -->
 <section>
   <div class="wrap">
     <div class="head">
@@ -498,80 +103,23 @@
       <h2><span class="en">What guests say</span><span class="fr">Ce qu'ils en disent</span></h2>
     </div>
     <div class="reviews">
-      <figure class="review" style="margin:0">
-        <blockquote><span class="en">“The chalet exceeded our expectations: modern, clean, well maintained and well equipped. The show-stopper is the view from the balconies.”</span><span class="fr">« Le chalet a dépassé nos attentes : moderne, propre, bien entretenu et bien équipé. La vue depuis les balcons est spectaculaire. »</span></blockquote>
-        <cite>Stevie G.</cite>
-      </figure>
-      <figure class="review" style="margin:0">
-        <blockquote><span class="en">“Very comfortable and spacious, which is usually not the case in the mountains. Nothing is missing, even for babies.”</span><span class="fr">« Très confortable et spacieux, ce qui n'est pas toujours le cas en montagne. Rien ne manque, même pour les bébés. »</span></blockquote>
-        <cite>Vanessa M.</cite>
-      </figure>
-      <figure class="review" style="margin:0">
-        <blockquote><span class="en">“We came for the restaurant and stayed for the rooms. The atmosphere was so good we stayed the whole weekend.”</span><span class="fr">« Nous sommes venus pour le restaurant et restés pour les chambres. L'ambiance était si bonne que nous sommes restés tout le week-end. »</span></blockquote>
-        <cite>Samuel G.</cite>
-      </figure>
+      <figure class="review" style="margin:0"><blockquote><span class="en">“The chalet exceeded our expectations: modern, clean, well maintained and well equipped. The show-stopper is the view from the balconies.”</span><span class="fr">« Le chalet a dépassé nos attentes : moderne, propre, bien entretenu et bien équipé. La vue depuis les balcons est spectaculaire. »</span></blockquote><cite>Stevie G.</cite></figure>
+      <figure class="review" style="margin:0"><blockquote><span class="en">“Very comfortable and spacious, which is usually not the case in the mountains. Nothing is missing, even for babies.”</span><span class="fr">« Très confortable et spacieux, ce qui n'est pas toujours le cas en montagne. Rien ne manque, même pour les bébés. »</span></blockquote><cite>Vanessa M.</cite></figure>
+      <figure class="review" style="margin:0"><blockquote><span class="en">“We came for the restaurant and stayed for the rooms. The atmosphere was so good we stayed the whole weekend.”</span><span class="fr">« Nous sommes venus pour le restaurant et restés pour les chambres. L'ambiance était si bonne que nous sommes restés tout le week-end. »</span></blockquote><cite>Samuel G.</cite></figure>
     </div>
   </div>
 </section>
 
-<!-- LOCATION -->
-<section id="location" class="band">
-  <div class="wrap split">
-    <div>
-      <p class="label"><span class="en">Location</span><span class="fr">Situation</span></p>
-      <h2><span class="en">Close to the centre of Valberg</span><span class="fr">Près du centre de Valberg</span></h2>
-      <p><span class="en">We are 400 m from the main Garibeuil ski lift, on the Place Centrale of this traditional French ski resort.</span><span class="fr">Nous sommes à 400 m de la remontée mécanique principale de Garibeuil, sur la Place Centrale de cette station de ski traditionnelle.</span></p>
-      <dl class="facts2">
-        <div><dt><span class="en">Address</span><span class="fr">Adresse</span></dt><dd>12 Rue Saint-Jean, Valberg, 06470 Péone</dd></div>
-        <div><dt><span class="en">Ski lift</span><span class="fr">Remontée</span></dt><dd><span class="en">Garibeuil, 400 m</span><span class="fr">Garibeuil, 400 m</span></dd></div>
-        <div><dt><span class="en">Ski area</span><span class="fr">Domaine</span></dt><dd><span class="en">56 pistes, 90 km</span><span class="fr">56 pistes, 90 km</span></dd></div>
-      </dl>
-      <div class="cta-row"><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=12+Rue+Saint-Jean%2C+06470+Valberg%2C+P%C3%A9one%2C+France" target="_blank" rel="noopener"><span class="en">Open in Google Maps</span><span class="fr">Ouvrir dans Google Maps</span></a></div>
-    </div>
-    <figure class="ph r43"><img src="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/snowed_in6-85940462-1920w.jpg" width="640" height="480" alt="The Chalet in winter snow" data-fr="Le Chalet sous la neige en hiver" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="contact">
-  <div class="wrap">
-    <p class="label"><span class="en">Contact</span><span class="fr">Contact</span></p>
-    <h2><span class="en">Plan your stay</span><span class="fr">Préparez votre séjour</span></h2>
-    <p><span class="en">Write in English or French. We reply in the language you use.</span><span class="fr">Écrivez en français ou en anglais. Nous répondons dans votre langue.</span></p>
-    <div class="ways">
-      <a href="mailto:rigoberti@btinternet.com">rigoberti@btinternet.com</a>
-      <a href="mailto:louise.prieto@wanadoo.fr">louise.prieto@wanadoo.fr</a>
-      <a href="tel:+33677040077">+33 (0)6 77 04 00 77</a>
-    </div>
-  </div>
-</section>
 </main>
-
 <footer>
   <div class="wrap">
-    <span>© LGF Chalets · <span class="en">welcoming guests since 2002</span><span class="fr">à votre service depuis 2002</span></span>
-    <span>12 Rue Saint-Jean, Valberg, 06470 Péone</span>
+    <div>
+      <div>© LGF Chalets · <span class="en">welcoming guests since 2002</span><span class="fr">à votre service depuis 2002</span></div>
+      <div>12 Rue Saint-Jean, Valberg, 06470 Péone</div>
+    </div>
+    <nav aria-label="Footer"><a href="index.html"><span class="en">Home</span><span class="fr">Accueil</span></a><a href="chalet.html"><span class="en">Chalet</span><span class="fr">Chalet</span></a><a href="studio.html"><span class="en">Studio</span><span class="fr">Studio</span></a><a href="rooms.html"><span class="en">Rooms</span><span class="fr">Chambres</span></a><a href="rates.html"><span class="en">Rates</span><span class="fr">Tarifs</span></a><a href="availability.html"><span class="en">Availability</span><span class="fr">Disponibilités</span></a><a href="getting-there.html"><span class="en">Getting there</span><span class="fr">Accès</span></a><a href="valberg.html"><span class="en">Valberg</span><span class="fr">Valberg</span></a><a href="faq.html"><span class="en">FAQ</span><span class="fr">FAQ</span></a><a href="contact.html"><span class="en">Contact</span><span class="fr">Contact</span></a></nav>
   </div>
 </footer>
-
-<script>
-  (function(){
-    var body=document.body, KEY='en';
-    function setLang(l){
-      KEY=l; body.setAttribute('data-lang',l); document.documentElement.setAttribute('lang',l);
-      document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-set')===l))});
-      document.querySelectorAll('img[data-fr]').forEach(function(i){
-        if(!i.hasAttribute('data-en')) i.setAttribute('data-en',i.getAttribute('alt')||'');
-        i.setAttribute('alt', l==='fr'? i.getAttribute('data-fr') : i.getAttribute('data-en'));
-      });
-    }
-    document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-set'))})});
-    var nav=(navigator.language||'en').toLowerCase();
-    setLang(nav.indexOf('fr')===0?'fr':'en');
-    var burger=document.getElementById('burger'), menu=document.getElementById('menu');
-    burger.addEventListener('click',function(){var open=menu.hidden;menu.hidden=!open;burger.setAttribute('aria-expanded',String(open))});
-    menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.hidden=true;burger.setAttribute('aria-expanded','false')})});
-  })();
-</script>
+<script src="assets/site.js"></script>
 </body>
 </html>
