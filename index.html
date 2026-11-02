@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Luxury Ski Chalet in Valberg, Sleeps 15 | Chalet à louer</title>
-<meta name="description" content="Self-catering ski chalet in Valberg sleeping up to 15, with three balconies facing the slopes and 400 m to the lift. Chalet à louer à Valberg, Alpes-Maritimes.">
-<meta property="og:title" content="Luxury Ski Chalet in Valberg, Sleeps 15 | Chalet à louer">
-<meta property="og:description" content="Self-catering ski chalet in Valberg sleeping up to 15, with three balconies facing the slopes and 400 m to the lift. Chalet à louer à Valberg, Alpes-Maritimes.">
+<title>Family Ski Chalet in Valberg, Sleeps 15 | Chalet à louer</title>
+<meta name="description" content="Spacious self-catering chalet in Valberg for families and groups of up to 15. Balconies facing the slopes, 400 m to the lift. Chalet à louer à Valberg, Alpes-Maritimes.">
+<meta property="og:title" content="Family ski chalet in Valberg, sleeps 15 | Chalet à louer">
+<meta property="og:description" content="Spacious self-catering chalet in Valberg for families and groups of up to 15. Balconies facing the slopes, 400 m to the lift. Chalet à louer à Valberg, Alpes-Maritimes.">
 <meta property="og:image" content="https://irp.cdn-website.com/a7f7689a/dms3rep/multi/opt/Snowy_Chalet2-1920w.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -111,6 +111,11 @@
   .fact b{display:block;font-family:var(--serif);font-weight:500;font-size:46px;line-height:1}
   .fact span{display:block;margin-top:8px;font-size:13.5px;color:var(--ink-soft)}
 
+  /* why */
+  .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+  .why h3{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
+  .why p{color:var(--ink-soft)}
+
   /* intro */
   .split{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
   .split h2{font-size:clamp(32px,4.4vw,50px);margin-block:12px 20px}
@@ -188,7 +193,7 @@
     .fact:nth-child(2){border-right:0}
     .fact:nth-child(-n+2){border-bottom:1px solid var(--line)}
     .mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .fac,.reviews,.strip{grid-template-columns:1fr}
+    .fac,.reviews,.strip,.why{grid-template-columns:1fr}
     .strip{gap:10px}
     .hero-in{padding-block:84px 52px}
     .rates li span:last-child{font-size:22px}
@@ -240,7 +245,7 @@
     <div class="hero-in">
       <p class="label"><span class="en">Valberg · Alpes d'Azur</span><span class="fr">Valberg · Alpes d'Azur</span></p>
       <h1><span class="en">A slice of England in a corner of France</span><span class="fr">Une tranche d'Angleterre dans un coin de France</span></h1>
-      <p class="lede"><span class="en">A timber chalet and its adjoining studio, a short walk from the centre of Valberg. Sleeps 2 to 15, with three balconies facing the ski slopes.</span><span class="fr">Un chalet en bois et son studio attenant, à quelques pas du centre de Valberg. De 2 à 15 personnes, avec trois balcons face aux pistes.</span></p>
+      <p class="lede"><span class="en">A timber chalet and adjoining studio with space for up to 15, three balconies facing the slopes and the lift 400 m away. Ski in winter, hike and golf in summer.</span><span class="fr">Un chalet en bois et son studio attenant pour jusqu'à 15 personnes, trois balcons face aux pistes et la remontée à 400 m. Ski en hiver, randonnée et golf en été.</span></p>
       <div class="cta-row">
         <a class="btn btn-gold" href="#availability"><span class="en">Check availability</span><span class="fr">Vérifier les disponibilités</span></a>
         <a class="btn btn-ghost" href="#rooms"><span class="en">See the rooms</span><span class="fr">Voir les chambres</span></a>
@@ -258,6 +263,26 @@
     <div class="fact"><b>56</b><span><span class="en">pistes, 90 km of skiing</span><span class="fr">pistes, 90 km de ski</span></span></div>
   </div>
 </div>
+
+<!-- WHY GUESTS CHOOSE US -->
+<section class="tight">
+  <div class="wrap">
+    <div class="why">
+      <div>
+        <h3><span class="en">Room for everyone</span><span class="fr">De la place pour tous</span></h3>
+        <p><span class="en">Sleeps 2 to 15 across the Chalet and the Studio. Book one or both for a big group, and each keeps its own kitchen and privacy.</span><span class="fr">De 2 à 15 personnes entre le Chalet et le Studio. Réservez l'un ou les deux pour un grand groupe, chacun avec sa cuisine et son intimité.</span></p>
+      </div>
+      <div>
+        <h3><span class="en">An easy walk to the lift</span><span class="fr">À pied jusqu'aux pistes</span></h3>
+        <p><span class="en">400 m from the Garibeuil lift, and close to the bakers, bars and shops, as our guests tell us.</span><span class="fr">À 400 m de la remontée de Garibeuil, et près de la boulangerie, des bars et des commerces, comme nous le disent nos hôtes.</span></p>
+      </div>
+      <div>
+        <h3><span class="en">A holiday in every season</span><span class="fr">Des vacances en toute saison</span></h3>
+        <p><span class="en">56 pistes and 90 km of skiing in winter. Hiking, cycling, kayaking, golf and summer luge when the snow goes.</span><span class="fr">56 pistes et 90 km de ski l'hiver. Randonnée, vélo, kayak, golf et luge d'été quand la neige fond.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- INTRO -->
 <section>
